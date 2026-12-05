@@ -16,14 +16,22 @@ the battery is just a CR2450 coin cell
 
 and the rotary encoder is just some adafruit something I had laying around.
 
+here is the schematic:
+
+<img width="1302" height="838" alt="image" src="https://github.com/user-attachments/assets/a4c87251-b235-4d22-9401-5d9cb3e07920" />
+
 # PCB
 
-the main difficulty with this PCB was getting the shape right, I had to make the outline first in an onshape sketch and then record the positions of each circle and use those as the offsets for arcs in kicad, and then do some snapping shenanigans. kicad really wasn't meant for that kind of thing. after that it was pretty much just connect the dots. Also fitting in the battery was pretty gnarly. I am yet to do the flower pattern on the silkscreen and copper mask, I will tell you how that goes when I finish it!
+the main difficulty with this PCB was getting the shape right, I had to make the outline first in an onshape sketch and then record the positions of each circle and use those as the offsets for arcs in kicad, and then do some snapping shenanigans. kicad really wasn't meant for that kind of thing. after that it was pretty much just connect the dots. Also fitting in the battery was pretty gnarly.
 
-also there are no manufacturing files yet because I'm gonna make those when I finish the board and this week dident require them
+I finished the copper pattern by using a custom fill area and a SVG. originally i was going to make the copper exposed and also have flowers on the silkscreen, but those both looked bad
 
-<img width="545" height="536" alt="2026-11-04-001146_hyprshot" src="https://github.com/user-attachments/assets/2eaf7e0a-93dd-4ea7-ab5a-b0c6091d77ce" />
-<img width="558" height="559" alt="2026-11-04-001116_hyprshot" src="https://github.com/user-attachments/assets/2f5f6884-1288-4663-8478-583bb8daa021" />
+here are the finished boards:
+
+<img width="784" height="824" alt="image" src="https://github.com/user-attachments/assets/9db04a18-1d91-4621-9845-984113708651" />
+
+<img width="910" height="955" alt="image" src="https://github.com/user-attachments/assets/41bdab68-73a9-46bf-85c4-f0e72db270ae" />
+<img width="903" height="950" alt="image" src="https://github.com/user-attachments/assets/e2d355d1-b8be-4fe8-9308-ea6cdff2b45d" />
 
 # Firmware
 
